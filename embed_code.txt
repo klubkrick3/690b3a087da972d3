@@ -1,0 +1,9 @@
+Video URL:
+https://klubkrick3.github.io/player/?list=https://raw.githubusercontent.com/klubkrick3/690b3a087da972d3/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://klubkrick3.github.io/player/?list=https://raw.githubusercontent.com/klubkrick3/690b3a087da972d3/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English [Forced] - Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/a40d1b3b7e4a30351dbead8f344ad5b8.ass
+  - eng (English [Full] - Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/29f8fdcb08995babe261715430de9e34.ass
